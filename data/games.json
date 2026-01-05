@@ -1,0 +1,302 @@
+[
+  {
+    "id": "1",
+    "title": "FIFA 21",
+    "developer": "EA Vancouver",
+    "publisher": "EA Sports",
+    "release_date": "2020-10-09",
+    "platforms": ["PlayStation 4", "PlayStation 5", "Xbox One", "Xbox Series X/S", "PC", "Nintendo Switch"],
+    "genre": "Sports",
+    "description": "FIFA 21 is a football simulation video game. It features improved gameplay mechanics, new skill moves, and updated team rosters. The game includes popular modes like Ultimate Team, Career Mode, and Volta Football."
+  },
+  {
+    "id": "2",
+    "title": "God of War Ragnarok",
+    "developer": "Santa Monica Studio",
+    "publisher": "Sony Interactive Entertainment",
+    "release_date": "2022-11-09",
+    "platforms": ["PlayStation 4", "PlayStation 5"],
+    "genre": "Action-Adventure",
+    "description": "God of War Ragnarok is an action-adventure game that continues the story of Kratos and Atreus. Set in Norse mythology, players explore the Nine Realms as they face the coming of Ragnarok. Features intense combat, puzzles, and an emotional narrative."
+  },
+  {
+    "id": "3",
+    "title": "Pokemon Red",
+    "developer": "Game Freak",
+    "publisher": "Nintendo",
+    "release_date": "1996-02-27",
+    "platforms": ["Game Boy"],
+    "genre": "RPG",
+    "description": "Pokemon Red is a role-playing video game that started the Pokemon franchise. Players capture and train creatures called Pokemon to battle other trainers. The game features 151 original Pokemon and introduced the iconic starter Pokemon Charmander, Bulbasaur, and Squirtle."
+  },
+  {
+    "id": "4",
+    "title": "Elden Ring",
+    "developer": "FromSoftware",
+    "publisher": "Bandai Namco Entertainment",
+    "release_date": "2022-02-25",
+    "platforms": ["PlayStation 4", "PlayStation 5", "Xbox One", "Xbox Series X/S", "PC"],
+    "genre": "Action RPG",
+    "description": "Elden Ring is an open-world action RPG created by FromSoftware in collaboration with George R.R. Martin. Set in the Lands Between, players explore a vast world filled with dungeons, bosses, and secrets. Known for its challenging combat and deep lore."
+  },
+  {
+    "id": "5",
+    "title": "The Legend of Zelda: Breath of the Wild",
+    "developer": "Nintendo EPD",
+    "publisher": "Nintendo",
+    "release_date": "2017-03-03",
+    "platforms": ["Nintendo Switch", "Wii U"],
+    "genre": "Action-Adventure",
+    "description": "Breath of the Wild is an open-world action-adventure game. Players control Link as he awakens from a 100-year slumber to defeat Calamity Ganon. Features innovative gameplay with climbing, cooking, and physics-based puzzles."
+  },
+  {
+    "id": "6",
+    "title": "Grand Theft Auto V",
+    "developer": "Rockstar North",
+    "publisher": "Rockstar Games",
+    "release_date": "2013-09-17",
+    "platforms": ["PlayStation 3", "PlayStation 4", "PlayStation 5", "Xbox 360", "Xbox One", "Xbox Series X/S", "PC"],
+    "genre": "Action-Adventure",
+    "description": "GTA V is an open-world action-adventure game set in the fictional state of San Andreas. Players follow three protagonists - Michael, Trevor, and Franklin - through interconnected stories of crime and heists. Features a massive online multiplayer mode called GTA Online."
+  },
+  {
+    "id": "7",
+    "title": "Minecraft",
+    "developer": "Mojang Studios",
+    "publisher": "Xbox Game Studios",
+    "release_date": "2011-11-18",
+    "platforms": ["PC", "PlayStation 4", "PlayStation 5", "Xbox One", "Xbox Series X/S", "Nintendo Switch", "Mobile"],
+    "genre": "Sandbox",
+    "description": "Minecraft is a sandbox game where players build and explore procedurally generated worlds made of blocks. Features survival mode, creative mode, and multiplayer. One of the best-selling video games of all time with over 300 million copies sold."
+  },
+  {
+    "id": "8",
+    "title": "The Witcher 3: Wild Hunt",
+    "developer": "CD Projekt Red",
+    "publisher": "CD Projekt",
+    "release_date": "2015-05-19",
+    "platforms": ["PlayStation 4", "PlayStation 5", "Xbox One", "Xbox Series X/S", "PC", "Nintendo Switch"],
+    "genre": "Action RPG",
+    "description": "The Witcher 3 is an open-world action RPG based on the book series by Andrzej Sapkowski. Players control Geralt of Rivia, a monster hunter searching for his adopted daughter. Known for its rich storytelling, complex characters, and detailed world."
+  },
+  {
+    "id": "9",
+    "title": "Red Dead Redemption 2",
+    "developer": "Rockstar Games",
+    "publisher": "Rockstar Games",
+    "release_date": "2018-10-26",
+    "platforms": ["PlayStation 4", "Xbox One", "PC"],
+    "genre": "Action-Adventure",
+    "description": "Red Dead Redemption 2 is an open-world western action-adventure game. Set in 1899, players follow Arthur Morgan and the Van der Linde gang as they flee across America. Features detailed world simulation, hunting, and an emotional story about loyalty and redemption."
+  },
+  {
+    "id": "10",
+    "title": "Cyberpunk 2077",
+    "developer": "CD Projekt Red",
+    "publisher": "CD Projekt",
+    "release_date": "2020-12-10",
+    "platforms": ["PlayStation 4", "PlayStation 5", "Xbox One", "Xbox Series X/S", "PC"],
+    "genre": "Action RPG",
+    "description": "Cyberpunk 2077 is an open-world action RPG set in Night City, a megalopolis obsessed with power and body modification. Players control V, a mercenary seeking a one-of-a-kind implant. Features branching storylines, character customization, and futuristic combat."
+  },
+  {
+    "id": "11",
+    "title": "Super Mario Odyssey",
+    "developer": "Nintendo EPD",
+    "publisher": "Nintendo",
+    "release_date": "2017-10-27",
+    "platforms": ["Nintendo Switch"],
+    "genre": "Platformer",
+    "description": "Super Mario Odyssey is a 3D platformer where Mario travels across various kingdoms to rescue Princess Peach from Bowser. Features Cappy, a sentient hat that allows Mario to capture and control enemies and objects. Praised for creative level design and exploration."
+  },
+  {
+    "id": "12",
+    "title": "Horizon Zero Dawn",
+    "developer": "Guerrilla Games",
+    "publisher": "Sony Interactive Entertainment",
+    "release_date": "2017-02-28",
+    "platforms": ["PlayStation 4", "PC"],
+    "genre": "Action RPG",
+    "description": "Horizon Zero Dawn is an action RPG set in a post-apocalyptic world where robotic creatures dominate the land. Players control Aloy, a hunter uncovering her mysterious past. Features strategic combat against machine enemies and a compelling sci-fi mystery."
+  },
+  {
+    "id": "13",
+    "title": "Dark Souls III",
+    "developer": "FromSoftware",
+    "publisher": "Bandai Namco Entertainment",
+    "release_date": "2016-04-12",
+    "platforms": ["PlayStation 4", "Xbox One", "PC"],
+    "genre": "Action RPG",
+    "description": "Dark Souls III is a challenging action RPG known for its punishing difficulty. Players journey through interconnected dark fantasy worlds, battling fearsome bosses. The final entry in the Dark Souls trilogy, featuring refined combat and memorable locations."
+  },
+  {
+    "id": "14",
+    "title": "Animal Crossing: New Horizons",
+    "developer": "Nintendo EPD",
+    "publisher": "Nintendo",
+    "release_date": "2020-03-20",
+    "platforms": ["Nintendo Switch"],
+    "genre": "Life Simulation",
+    "description": "Animal Crossing: New Horizons is a life simulation game where players develop a deserted island into a thriving community. Features real-time gameplay, crafting, and customization. Became a cultural phenomenon during the COVID-19 pandemic."
+  },
+  {
+    "id": "15",
+    "title": "Sekiro: Shadows Die Twice",
+    "developer": "FromSoftware",
+    "publisher": "Activision",
+    "release_date": "2019-03-22",
+    "platforms": ["PlayStation 4", "Xbox One", "PC"],
+    "genre": "Action-Adventure",
+    "description": "Sekiro is an action-adventure game set in feudal Japan. Players control a shinobi named Wolf on a quest for revenge. Features precision combat, stealth mechanics, and a unique resurrection system. Won Game of the Year at The Game Awards 2019."
+  },
+  {
+    "id": "16",
+    "title": "Halo: Combat Evolved",
+    "developer": "Bungie",
+    "publisher": "Microsoft Game Studios",
+    "release_date": "2001-11-15",
+    "platforms": ["Xbox", "PC"],
+    "genre": "FPS",
+    "description": "Halo: Combat Evolved is a first-person shooter that defined console FPS gaming. Players control Master Chief, a supersoldier fighting against the alien Covenant. Features iconic weapons, vehicles, and the introduction of Cortana. Launched the Xbox as a gaming platform."
+  },
+  {
+    "id": "17",
+    "title": "The Last of Us",
+    "developer": "Naughty Dog",
+    "publisher": "Sony Interactive Entertainment",
+    "release_date": "2013-06-14",
+    "platforms": ["PlayStation 3", "PlayStation 4"],
+    "genre": "Action-Adventure",
+    "description": "The Last of Us is a post-apocalyptic action-adventure game following Joel and Ellie across a fungus-ravaged America. Features stealth combat, resource management, and an emotionally devastating story. Widely considered one of the greatest video games ever made."
+  },
+  {
+    "id": "18",
+    "title": "Hollow Knight",
+    "developer": "Team Cherry",
+    "publisher": "Team Cherry",
+    "release_date": "2017-02-24",
+    "platforms": ["PC", "PlayStation 4", "Xbox One", "Nintendo Switch"],
+    "genre": "Metroidvania",
+    "description": "Hollow Knight is a Metroidvania action-adventure game set in the underground kingdom of Hallownest. Players control a nameless knight exploring interconnected areas filled with secrets and challenging bosses. Known for its atmospheric art style and tight controls."
+  },
+  {
+    "id": "19",
+    "title": "Stardew Valley",
+    "developer": "ConcernedApe",
+    "publisher": "ConcernedApe",
+    "release_date": "2016-02-26",
+    "platforms": ["PC", "PlayStation 4", "Xbox One", "Nintendo Switch", "Mobile"],
+    "genre": "Life Simulation",
+    "description": "Stardew Valley is a farming simulation RPG where players inherit a run-down farm. Features crop growing, animal husbandry, mining, fishing, and relationship building with townspeople. Created entirely by one developer and became a massive indie success."
+  },
+  {
+    "id": "20",
+    "title": "Mass Effect 2",
+    "developer": "BioWare",
+    "publisher": "Electronic Arts",
+    "release_date": "2010-01-26",
+    "platforms": ["PC", "PlayStation 3", "Xbox 360"],
+    "genre": "Action RPG",
+    "description": "Mass Effect 2 is an action RPG where Commander Shepard assembles a team to fight the Collectors. Features third-person shooter combat, branching dialogue, and decisions that impact the story. Often cited as one of the best RPGs of its generation."
+  },
+  {
+    "id": "21",
+    "title": "Doom (2016)",
+    "developer": "id Software",
+    "publisher": "Bethesda Softworks",
+    "release_date": "2016-05-13",
+    "platforms": ["PC", "PlayStation 4", "Xbox One", "Nintendo Switch"],
+    "genre": "FPS",
+    "description": "Doom (2016) is a fast-paced first-person shooter and reboot of the classic franchise. Players control the Doom Slayer battling demons from Hell on Mars. Features brutal Glory Kills, heavy metal soundtrack, and relentless action. Revitalized the Doom franchise."
+  },
+  {
+    "id": "22",
+    "title": "Persona 5",
+    "developer": "Atlus",
+    "publisher": "Atlus",
+    "release_date": "2016-09-15",
+    "platforms": ["PlayStation 3", "PlayStation 4"],
+    "genre": "JRPG",
+    "description": "Persona 5 is a JRPG where players control a high school student who becomes a Phantom Thief. Features turn-based combat, social simulation, and dungeon crawling. Known for its stylish art direction, jazz-influenced soundtrack, and themes of rebellion."
+  },
+  {
+    "id": "23",
+    "title": "Bloodborne",
+    "developer": "FromSoftware",
+    "publisher": "Sony Interactive Entertainment",
+    "release_date": "2015-03-24",
+    "platforms": ["PlayStation 4"],
+    "genre": "Action RPG",
+    "description": "Bloodborne is an action RPG set in the gothic city of Yharnam during a night of the hunt. Players battle beasts and cosmic horrors with aggressive, fast-paced combat. Features Lovecraftian horror themes and is considered one of the best PS4 exclusives."
+  },
+  {
+    "id": "24",
+    "title": "Portal 2",
+    "developer": "Valve",
+    "publisher": "Valve",
+    "release_date": "2011-04-19",
+    "platforms": ["PC", "PlayStation 3", "Xbox 360"],
+    "genre": "Puzzle",
+    "description": "Portal 2 is a first-person puzzle game where players use a portal gun to solve physics-based challenges. Features a memorable story with GLaDOS and Wheatley, co-op mode, and brilliant level design. Praised for its humor and innovative puzzle mechanics."
+  },
+  {
+    "id": "25",
+    "title": "Terraria",
+    "developer": "Re-Logic",
+    "publisher": "505 Games",
+    "release_date": "2011-05-16",
+    "platforms": ["PC", "PlayStation 4", "Xbox One", "Nintendo Switch", "Mobile"],
+    "genre": "Sandbox",
+    "description": "Terraria is a 2D sandbox action-adventure game with exploration, crafting, and combat. Players dig, fight, explore, and build in procedurally generated worlds. Features hundreds of enemies, bosses, and items. Often described as '2D Minecraft with more combat.'"
+  },
+  {
+    "id": "26",
+    "title": "Final Fantasy VII",
+    "developer": "Square",
+    "publisher": "Square",
+    "release_date": "1997-01-31",
+    "platforms": ["PlayStation", "PC"],
+    "genre": "JRPG",
+    "description": "Final Fantasy VII is a landmark JRPG following Cloud Strife and eco-terrorist group AVALANCHE fighting the Shinra corporation. Features the iconic Materia system, memorable characters like Sephiroth, and an emotional story. Considered one of the most influential RPGs ever."
+  },
+  {
+    "id": "27",
+    "title": "Super Smash Bros. Ultimate",
+    "developer": "Bandai Namco Studios",
+    "publisher": "Nintendo",
+    "release_date": "2018-12-07",
+    "platforms": ["Nintendo Switch"],
+    "genre": "Fighting",
+    "description": "Super Smash Bros. Ultimate is a crossover fighting game featuring characters from Nintendo and third-party franchises. Includes 89 playable fighters, over 100 stages, and various game modes. Became the best-selling fighting game of all time."
+  },
+  {
+    "id": "28",
+    "title": "Celeste",
+    "developer": "Maddy Makes Games",
+    "publisher": "Maddy Makes Games",
+    "release_date": "2018-01-25",
+    "platforms": ["PC", "PlayStation 4", "Xbox One", "Nintendo Switch"],
+    "genre": "Platformer",
+    "description": "Celeste is a precision platformer about climbing Celeste Mountain. Features tight controls, challenging levels, and a touching story about anxiety and self-acceptance. Includes an assist mode for accessibility. Won Best Independent Game at The Game Awards 2018."
+  },
+  {
+    "id": "29",
+    "title": "Monster Hunter: World",
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "release_date": "2018-01-26",
+    "platforms": ["PlayStation 4", "Xbox One", "PC"],
+    "genre": "Action RPG",
+    "description": "Monster Hunter: World is an action RPG where players hunt massive creatures in a living ecosystem. Features 14 weapon types, multiplayer co-op, and deep crafting systems. Became Capcom's best-selling game ever and brought Monster Hunter to mainstream audiences."
+  },
+  {
+    "id": "30",
+    "title": "Disco Elysium",
+    "developer": "ZA/UM",
+    "publisher": "ZA/UM",
+    "release_date": "2019-10-15",
+    "platforms": ["PC", "PlayStation 4", "PlayStation 5", "Xbox One", "Xbox Series X/S", "Nintendo Switch"],
+    "genre": "RPG",
+    "description": "Disco Elysium is a groundbreaking RPG where players control an amnesiac detective solving a murder case. Features no combat, instead using a skill system representing aspects of the protagonist's psyche. Praised for its writing, world-building, and philosophical themes."
+  }
+]
